@@ -1,6 +1,6 @@
 # 🛍️ Vaangikkoo - Modern E-Commerce Web App
 
-Vaangikkoo is a modern, responsive e-commerce web application built with **Next.js (App Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It features product listing, dynamic product detail views, real-time client-side search filtering, and state-managed cart operations powered by React Context.
+Vaangikkoo is a modern, responsive e-commerce web application built with **Next.js (Page Router)**, **React 19**, **TypeScript**, and **Tailwind CSS v4**. It features product listing, dynamic product detail views, real-time client-side search filtering, and state-managed cart operations powered by React Context.
 
 ---
 
