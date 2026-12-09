@@ -17,7 +17,7 @@ Vaangikkoo is a modern, responsive e-commerce web application built with **Next.
 
 ## 🛠️ Tech Stack
 
-- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Framework:** [Next.js](https://nextjs.org/) (Page Router)
 - **Library:** [React 19](https://react.dev/)
 - **Language:** [TypeScript](https://www.typescriptlang.org/)
 - **Styling:** [Tailwind CSS v4](https://tailwindcss.com/) & Vanilla CSS Modules
